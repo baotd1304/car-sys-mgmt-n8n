@@ -1,0 +1,6 @@
+emp_id,display_name,password_hash,role,is_active,reset_requested,must_change
+ADMIN,Admin,bd76c7e5cdfeb974fea984f7e234a5d426d76d1be8f742cbe69e079d1b1db1c0,admin,TRUE,FALSE,FALSE
+DISPATCHER,Tran Thi Mai,4788052f4fc044186d8b9c46be87b4e84ae37ea1dbc1e567114675ca0565f7d5,dispatcher,TRUE,FALSE,FALSE
+MANAGER,Pham Minh Quan,8df8613ad608c562bcf4fc27ddf544e3d699696fa9996602ecafc1ca449d5b18,manager,TRUE,FALSE,FALSE
+DRIVER,Le Van Hung,f317e97dbd8053b72e0416df2b0507613edd4fee95a7a536f137e28e40b3e4c2,driver,TRUE,FALSE,FALSE
+USER,Nguyen Van An,99509d2c765e113d086a7b14dd65f340b1f251ae6898635f3c09341885837d54,user,TRUE,FALSE,FALSE

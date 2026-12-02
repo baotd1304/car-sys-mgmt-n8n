@@ -1,0 +1,20 @@
+﻿car_id,service_type,done_date,done_km,every_km,note,cost,garage,invoice_no
+1,Oil change,2026-04-10,36990,10000,,1350000,Toyota Ly Thuong Kiet,HD-1037
+1,Tires,2026-05-11,30040,40000,,8550000,Toyota Ly Thuong Kiet,HD-1074
+1,Check-up,2026-06-12,30040,20000,,2650000,Toyota Ly Thuong Kiet,HD-1111
+2,Oil change,2026-07-13,21770,10000,,1500000,Ford Saigon,HD-1148
+2,Tires,2026-08-14,10070,40000,,8700000,Ford Saigon,HD-1185
+2,Check-up,2026-09-15,20070,20000,,2800000,Ford Saigon,HD-1222
+3,Oil change,2026-04-16,14558,10000,,1200000,Mitsubishi An Du,HD-1259
+3,Tires,2026-05-17,12558,40000,,8400000,Mitsubishi An Du,HD-1296
+3,Check-up,2026-06-18,12558,20000,,2500000,Mitsubishi An Du,HD-1333
+4,Oil change,2026-07-10,54990,10000,,1350000,Hyundai Truong Chinh,HD-1370
+4,Tires,2026-08-11,39990,40000,,8550000,Hyundai Truong Chinh,HD-1407
+4,Check-up,2026-09-12,42790,20000,,2650000,Hyundai Truong Chinh,HD-1444
+5,Oil change,2026-04-13,6083,10000,,1500000,Toyota Ly Thuong Kiet,HD-1481
+5,Tires,2026-05-14,6083,40000,,8700000,Toyota Ly Thuong Kiet,HD-1518
+5,Check-up,2026-06-15,6083,20000,,2800000,Toyota Ly Thuong Kiet,HD-1555
+1,Brake Pads,2026-03-20,26000,30000,Front & rear pads,3200000,Toyota Ly Thuong Kiet,HD-1012
+1,Battery,2025-01-15,22000,0,12V 65Ah,2100000,Toyota Ly Thuong Kiet,HD-0891
+2,Brake Pads,2026-02-10,12500,30000,,3400000,Ford Saigon,HD-0950
+2,Battery,2024-12-01,10000,0,Replaced 12V battery,2200000,Ford Saigon,HD-0810

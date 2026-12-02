@@ -1,0 +1,67 @@
+﻿car_id,month,amount,note,status,entered_by,entered_at,locked_by,locked_at,reopen_log
+1,2026-07,32374000,INV-202607-41,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+2,2026-07,37746000,INV-202607-42,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+3,2026-07,24352000,INV-202607-43,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+4,2026-07,43782000,INV-202607-44,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+5,2026-07,31547000,INV-202607-45,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+6,2026-07,25740000,INV-202607-46,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+7,2026-07,37440000,INV-202607-47,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+8,2026-07,25035000,INV-202607-48,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+9,2026-07,28815000,INV-202607-49,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+10,2026-07,35700000,INV-202607-50,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+11,2026-07,26131000,INV-202607-51,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+12,2026-07,26036000,INV-202607-52,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+13,2026-07,25500000,INV-202607-53,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+14,2026-07,29945000,INV-202607-54,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+15,2026-07,37740000,INV-202607-55,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+16,2026-07,31680000,INV-202607-56,Locked,Tran Thi Mai,2026-08-06 09:12,Tran Thi Mai,2026-08-10 16:30,
+1,2026-08,33957000,INV-202608-41,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+2,2026-08,36944000,INV-202608-42,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+3,2026-08,27518000,INV-202608-43,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+4,2026-08,39484000,INV-202608-44,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+5,2026-08,30668000,INV-202608-45,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+6,2026-08,45968000,INV-202608-46,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+7,2026-08,51000000,INV-202608-47,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+8,2026-08,45183000,INV-202608-48,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+9,2026-08,36414000,INV-202608-49,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+10,2026-08,41778000,INV-202608-50,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+11,2026-08,33067000,INV-202608-51,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+12,2026-08,29193000,INV-202608-52,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+13,2026-08,28815000,INV-202608-53,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+14,2026-08,27624000,INV-202608-54,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+15,2026-08,36630000,INV-202608-55,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+16,2026-08,33280000,INV-202608-56,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+17,2026-08,30000000,INV-202608-57,Locked,Tran Thi Mai,2026-09-06 09:12,Tran Thi Mai,2026-09-10 16:30,2026-09-12 10:05 · opened again: Sun Car Rental sent a new invoice for 51G-678.90 · by Tran Thi Mai
+1,2026-09,32651000,INV-202609-41,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+2,2026-09,40368000,INV-202609-42,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+3,2026-09,24890000,INV-202609-43,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+4,2026-09,38323000,INV-202609-44,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+5,2026-09,32165000,INV-202609-45,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+6,2026-09,42100000,INV-202609-46,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+7,2026-09,43222000,INV-202609-47,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+8,2026-09,28188000,INV-202609-48,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+9,2026-09,27027000,INV-202609-49,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+10,2026-09,43264000,INV-202609-50,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+11,2026-09,26395000,INV-202609-51,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+12,2026-09,28290000,INV-202609-52,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+13,2026-09,26010000,INV-202609-53,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+14,2026-09,26235000,INV-202609-54,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+15,2026-09,38480000,INV-202609-55,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+16,2026-09,32000000,INV-202609-56,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+17,2026-09,33900000,INV-202609-57,Locked,Tran Thi Mai,2026-10-06 09:12,Tran Thi Mai,2026-10-10 16:30,
+1,2026-10,38773000,INV-202610-41,Open,Tran Thi Mai,2026-11-06 09:12,,,
+2,2026-10,39392000,INV-202610-42,Open,Tran Thi Mai,2026-11-06 09:12,,,
+3,2026-10,25817000,INV-202610-43,Open,Tran Thi Mai,2026-11-06 09:12,,,
+4,2026-10,41445000,INV-202610-44,Open,Tran Thi Mai,2026-11-06 09:12,,,
+6,2026-10,49946000,INV-202610-46,Open,Tran Thi Mai,2026-11-06 09:12,,,
+7,2026-10,53550000,INV-202610-47,Open,Tran Thi Mai,2026-11-06 09:12,,,
+8,2026-10,39456000,INV-202610-48,Open,Tran Thi Mai,2026-11-06 09:12,,,
+9,2026-10,37690000,INV-202610-49,Open,Tran Thi Mai,2026-11-06 09:12,,,
+10,2026-10,41450000,INV-202610-50,Open,Tran Thi Mai,2026-11-06 09:12,,,
+11,2026-10,37393000,INV-202610-51,Open,Tran Thi Mai,2026-11-06 09:12,,,
+12,2026-10,25536000,INV-202610-52,Open,Tran Thi Mai,2026-11-06 09:12,,,
+13,2026-10,27217000,INV-202610-53,Open,Tran Thi Mai,2026-11-06 09:12,,,
+14,2026-10,27560000,INV-202610-54,Open,Tran Thi Mai,2026-11-06 09:12,,,
+15,2026-10,37000000,INV-202610-55,Open,Tran Thi Mai,2026-11-06 09:12,,,
+16,2026-10,36160000,INV-202610-56,Open,Tran Thi Mai,2026-11-06 09:12,,,
+17,2026-10,30600000,INV-202610-57,Open,Tran Thi Mai,2026-11-06 09:12,,,
